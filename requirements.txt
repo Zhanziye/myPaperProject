@@ -1,0 +1,14 @@
+# Qwen3 support and Trainer/Accelerate integration
+transformers>=4.51
+datasets>=2.19
+accelerate>=1.2
+safetensors>=0.4
+
+# Install a CUDA-compatible PyTorch build for the target server.
+# Keeping torch unpinned here avoids forcing a CPU wheel or the wrong CUDA version.
+torch>=2.2
+
+# Optional visualization dependencies used by the existing analysis scripts.
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
