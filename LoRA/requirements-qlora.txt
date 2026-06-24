@@ -1,0 +1,4 @@
+-r requirements.txt
+
+# Optional: required only by --load_in_4bit. Install a build compatible with the server CUDA setup.
+bitsandbytes>=0.43
